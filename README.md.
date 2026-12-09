@@ -1,0 +1,19 @@
+Medicine Donation & Request Management System
+Project Overview
+A desktop-based application developed using Python, MySQL, and Tkinter to manage medicine requests.
+Technologies Used
+- Python
+- MySQL
+- Tkinter
+- MySQL Connector
+ Features
+- Add medicine requests using Patient ID, Medicine ID, and Quantity.
+- Store request details in a MySQL database.
+- Automatically assign a Pending status to new requests.
+- View all submitted medicine requests.
+- Validate input fields before inserting records.
+- Display success and error messages.
+How It Works
+The application connects to a MySQL database and provides a graphical interface for adding and viewing medicine requests.
+ Project Type
+Academic Mini Project
